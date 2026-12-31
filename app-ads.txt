@@ -1,0 +1,9 @@
+# LorkoLab app-ads.txt (https://lorkolab.github.io/app-ads.txt)
+# IAB Tech Lab Authorized Sellers for Apps specification
+#
+# SETUP:
+# Replace pub-XXXXXXXXXXXXXXXX below with your real Google AdMob Publisher ID
+# (found in AdMob -> Settings -> Account information -> Publisher ID),
+# then commit and push to main.
+#
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
