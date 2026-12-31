@@ -1,22 +1,17 @@
-# LorkoLab Brand Assets
+# LorkoLab Brand & Product Assets
 
-This directory holds the static brand marks referenced by `lorkolab.github.io` and `.github/profile/README.md`.
+This directory holds the official studio and product icons served by `https://lorkolab.github.io/assets/` and referenced by `.github/profile/README.md`.
 
-## Active Asset Slots
+## Official Assets
 
-| File | Purpose | Format & Recommended Size |
+| File | Product / Brand | Format & Dimensions |
 | :--- | :--- | :--- |
-| `raccoon-mark.svg` | Primary geometric raccoon icon, hero badge, and browser favicon | Flat 2D SVG (`128x128` viewBox, sharp corners) |
-| `lorkolab-lockup.svg` | Horizontal lockup (raccoon mark + `LORKO LAB` wordmark) for header & GitHub org README | Flat 2D SVG (`420x96` viewBox) |
-| `raccoon-mark.png` *(optional)* | Raster fallback / Google Play & social avatar export | PNG (`512x512` or `1024x1024`) |
-| `lorkolab-lockup.png` *(optional)* | Raster fallback for platforms without SVG support | PNG (`1260x288`, 3x) |
-| `og-card.png` *(optional)* | Open Graph social preview card | PNG (`1200x630`, `#0F1722` background) |
-
-## Replacing Placeholders
-
-To swap in finalized vector or PNG artwork without modifying HTML:
-1. Overwrite `raccoon-mark.svg` and/or `lorkolab-lockup.svg` in place, keeping the same filenames.
-2. Add optional PNG exports (`raccoon-mark.png`, `lorkolab-lockup.png`, `og-card.png`) to this folder when ready.
+| `lorkolab-logo.jpg` | **LorkoLab** — Official geometric raccoon studio logo | JPEG (`2000x1851`) |
+| `block-pulse-icon.png` | **Block Pulse: Puzzle Blast** — 3x3 block grid & star game icon | PNG (`512x512`) |
+| `sleeper-icon.png` | **Sleeper: Spy Party Game** — Top Secret dossier folder & paperclip icon | PNG (`1024x1024`) |
+| `nort-icon.jpg` | **Nort** — Origami `N` & star app icon | JPEG (`512x512`) |
+| `raccoon-mark.svg` | Flat 2D vector slot for geometric raccoon mark | SVG (`128x128` viewBox) |
+| `lorkolab-lockup.svg` | Flat 2D vector horizontal lockup slot | SVG (`420x96` viewBox) |
 
 ## Palette Reference
 
