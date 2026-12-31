@@ -1,44 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="LorkoLab geometric raccoon mark">
-  <!-- Background square frame (flat 2D, sharp corners) -->
-  <rect x="0" y="0" width="128" height="128" fill="#0F1722"/>
-  <rect x="1" y="1" width="126" height="126" fill="none" stroke="#334155" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="LorkoLab frameless geometric raccoon mark">
+  <!-- Frameless flat 2D geometric raccoon head (no outer border, no hexagon, no glow, no shadows) -->
+  <!-- Left & right outer ears -->
+  <polygon points="18,46 25,14 48,30 38,38 29,29 27,44" fill="#F4F7FA"/>
+  <polygon points="110,46 103,14 80,30 90,38 99,29 101,44" fill="#F4F7FA"/>
 
-  <!-- Subtle blueprint construction guides -->
-  <line x1="64" y1="8" x2="64" y2="120" stroke="#334155" stroke-width="1" stroke-dasharray="3 3" opacity="0.45"/>
-  <line x1="8" y1="64" x2="120" y2="64" stroke="#334155" stroke-width="1" stroke-dasharray="3 3" opacity="0.45"/>
+  <!-- Crown wedge -->
+  <polygon points="64,21 82,27 64,39 46,27" fill="#F4F7FA"/>
 
-  <!-- Outer ears (sharp polygonal vectors) -->
-  <polygon points="22,48 26,18 50,34" fill="#162032" stroke="#F4F7FA" stroke-width="2" stroke-linejoin="miter"/>
-  <polygon points="106,48 102,18 78,34" fill="#162032" stroke="#F4F7FA" stroke-width="2" stroke-linejoin="miter"/>
+  <!-- Brow chevrons -->
+  <polygon points="46,42 61,58 55,67 48,55" fill="#F4F7FA"/>
+  <polygon points="82,42 67,58 73,67 80,55" fill="#F4F7FA"/>
 
-  <!-- Inner ear amber facets -->
-  <polygon points="29,40 31,26 43,35" fill="#F59E0B"/>
-  <polygon points="99,40 97,26 85,35" fill="#F59E0B"/>
+  <!-- Left & right cheek-stripe crests -->
+  <polygon points="22,52 38,44 53,56 46,61 36,54 22,68 33,73 26,80 41,94 25,92 10,73" fill="#F4F7FA"/>
+  <polygon points="106,52 90,44 75,56 82,61 92,54 106,68 95,73 102,80 87,94 103,92 118,73" fill="#F4F7FA"/>
 
-  <!-- Head silhouette (flat low-poly geometric diamond-hex) -->
-  <polygon points="64,28 106,48 112,72 88,96 64,110 40,96 16,72 22,48" fill="#F4F7FA"/>
+  <!-- Sharp amber geometric eyes -->
+  <polygon points="39,65 49,64 53,71 45,73" fill="#F59E0B"/>
+  <polygon points="89,65 79,64 75,71 83,73" fill="#F59E0B"/>
 
-  <!-- Upper forehead ridge -->
-  <polygon points="64,28 84,42 64,54 44,42" fill="#94A3B8" opacity="0.35"/>
+  <!-- Muzzle cheek blocks -->
+  <polygon points="59,75 43,92 50,104 61,100 54,93 58,86" fill="#F4F7FA"/>
+  <polygon points="69,75 85,92 78,104 67,100 74,93 70,86" fill="#F4F7FA"/>
 
-  <!-- Raccoon mask (left & right angular bands) -->
-  <polygon points="22,48 58,56 54,78 24,78 16,72" fill="#0F1722"/>
-  <polygon points="106,48 70,56 74,78 104,78 112,72" fill="#0F1722"/>
+  <!-- Nose bridge highlight -->
+  <polygon points="59,89 69,89 67,93 61,93" fill="#F4F7FA"/>
 
-  <!-- Center bridge stripe -->
-  <polygon points="64,28 70,56 64,84 58,56" fill="#162032"/>
-
-  <!-- Geometric eyes (sharp amber diamonds) -->
-  <polygon points="41,62 48,66 41,70 34,66" fill="#F59E0B"/>
-  <polygon points="87,62 94,66 87,70 80,66" fill="#F59E0B"/>
-
-  <!-- Lower muzzle facets -->
-  <polygon points="40,96 64,84 88,96 64,110" fill="#162032"/>
-  <polygon points="48,92 64,84 80,92 64,102" fill="#F4F7FA"/>
-
-  <!-- Nose (sharp inverted triangle) -->
-  <polygon points="56,90 72,90 64,100" fill="#0F1722"/>
-
-  <!-- Blueprint corner registration ticks -->
-  <path d="M8,16 L8,8 L16,8 M112,8 L120,8 L120,16 M8,112 L8,120 L16,120 M112,120 L120,120 L120,112" fill="none" stroke="#F59E0B" stroke-width="1.5"/>
+  <!-- Chin facet -->
+  <polygon points="53,106 64,104 75,106 64,114" fill="#F4F7FA"/>
 </svg>
