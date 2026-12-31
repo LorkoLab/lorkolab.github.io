@@ -6,4 +6,4 @@
 # (found in AdMob -> Settings -> Account information -> Publisher ID),
 # then commit and push to main.
 #
-google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-4641136151835468, DIRECT, f08c47fec0942fa0
